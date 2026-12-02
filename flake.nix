@@ -2,7 +2,7 @@
   description = "Windows VM tooling for testing Nix on Windows";
 
   inputs = {
-    nix.url = "github:nix-windows/nix/windows-demo-1";
+    nix.url = "github:NixOS/nix?ref=refs/pull/16945/head";
     nixpkgs.follows = "nix/nixpkgs";
   };
 
