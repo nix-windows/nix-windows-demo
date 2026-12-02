@@ -1,9 +1,12 @@
 # Nix on Windows Demo
 
 Builds a [Windows ValidationOS](https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/validation-os-overview)
-VM image with a cross-compiled [Nix](https://github.com/nix-windows/nix/tree/windows-demo-1)
+VM image with a cross-compiled [Nix](https://github.com/NixOS/nix)
 package manager pre-installed. No Windows license or installation required --
 ValidationOS is a free minimal Windows environment intended for testing.
+
+(For now, Nix is built with one fix not yet merged upstream: [NixOS/nix#16945](https://github.com/NixOS/nix/pull/16945).
+That should be merged momentarily!)
 
 ## Quick start
 
